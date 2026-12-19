@@ -1,0 +1,369 @@
+[
+  {
+    "runId": "2026-12-19-4fc70b",
+    "runKey": "2026-12-19",
+    "startedAt": "2026-12-19T05:16:14.671Z",
+    "finishedAt": "2026-12-19T05:21:33.991Z",
+    "mode": "full",
+    "stats": {
+      "sources": 9,
+      "sourceFailures": 1,
+      "fetched": 170,
+      "kept": 169,
+      "duplicatesByUrlOrSeen": 0,
+      "duplicatesByTitle": 1,
+      "duplicatesBySeen": 0,
+      "observed": 169
+    },
+    "drafted": [
+      {
+        "id": "post-1797657693985-0",
+        "slug": "minutes-of-the-monetary-policy-committee-what-smes-should-do",
+        "title": "Minutes of the Monetary Policy Committee: what SMEs should do",
+        "status": "READY",
+        "verdict": "pass",
+        "writer": "llm"
+      }
+    ]
+  },
+  {
+    "runId": "2026-12-19-e6a89e",
+    "runKey": "2026-12-19",
+    "startedAt": "2026-12-19T05:08:49.301Z",
+    "finishedAt": "2026-12-19T05:12:41.268Z",
+    "mode": "full",
+    "stats": {
+      "sources": 9,
+      "sourceFailures": 0,
+      "fetched": 190,
+      "kept": 189,
+      "duplicatesByUrlOrSeen": 0,
+      "duplicatesByTitle": 1,
+      "duplicatesBySeen": 0,
+      "observed": 189
+    },
+    "drafted": [
+      {
+        "id": "post-1797657161258-0",
+        "slug": "minutes-of-the-monetary-policy-committee-meeting-an-sme-guide",
+        "title": "Minutes of the Monetary Policy Committee Meeting: An SME Guide",
+        "status": "DRAFT",
+        "verdict": "fail",
+        "writer": "llm"
+      }
+    ]
+  },
+  {
+    "runId": "2026-12-19-962aeb",
+    "runKey": "2026-12-19",
+    "startedAt": "2026-12-19T05:03:27.037Z",
+    "finishedAt": "2026-12-19T05:06:28.779Z",
+    "mode": "full",
+    "stats": {
+      "sources": 9,
+      "sourceFailures": 0,
+      "fetched": 190,
+      "kept": 189,
+      "duplicatesByUrlOrSeen": 0,
+      "duplicatesByTitle": 1,
+      "duplicatesBySeen": 0,
+      "observed": 189
+    },
+    "drafted": [
+      {
+        "id": "post-1797656788769-0",
+        "slug": "minutes-monetary-policy-committee-meeting-what-smes-should-do",
+        "title": "Minutes Monetary Policy Committee Meeting: What SMEs Should Do",
+        "status": "READY",
+        "verdict": "pass",
+        "writer": "llm"
+      }
+    ]
+  },
+  {
+    "runId": "2026-12-19-44c736",
+    "runKey": "2026-12-19",
+    "startedAt": "2026-12-19T04:57:31.706Z",
+    "finishedAt": "2026-12-19T05:01:04.834Z",
+    "mode": "full",
+    "stats": {
+      "sources": 9,
+      "sourceFailures": 0,
+      "fetched": 190,
+      "kept": 189,
+      "duplicatesByUrlOrSeen": 0,
+      "duplicatesByTitle": 1,
+      "duplicatesBySeen": 0,
+      "observed": 189
+    },
+    "drafted": [
+      {
+        "id": "post-1797656464825-0",
+        "slug": "minutes-monetary-policy-committee-meeting-what-smes-should-do",
+        "title": "Minutes Monetary Policy Committee Meeting: What SMEs Should Do",
+        "status": "READY",
+        "verdict": "pass",
+        "writer": "llm"
+      }
+    ]
+  },
+  {
+    "runId": "2026-12-19-d2dff3",
+    "runKey": "2026-12-19",
+    "startedAt": "2026-12-18T23:21:48.632Z",
+    "finishedAt": "2026-12-18T23:25:28.969Z",
+    "mode": "full",
+    "stats": {
+      "sources": 9,
+      "sourceFailures": 0,
+      "fetched": 190,
+      "kept": 188,
+      "duplicatesByUrlOrSeen": 0,
+      "duplicatesByTitle": 2,
+      "duplicatesBySeen": 0,
+      "observed": 188
+    },
+    "drafted": [
+      {
+        "id": "post-1797636328955-0",
+        "slug": "money-market-operations-as-on-december-17-2026",
+        "title": "Money Market Operations as on December 17, 2026",
+        "status": "READY",
+        "verdict": "pass",
+        "writer": "template"
+      }
+    ]
+  },
+  {
+    "runId": "2026-12-19-dc35f6",
+    "runKey": "2026-12-19",
+    "startedAt": "2026-12-18T23:18:07.681Z",
+    "finishedAt": "2026-12-18T23:18:09.116Z",
+    "mode": "full",
+    "stats": {
+      "sources": 9,
+      "sourceFailures": 1,
+      "fetched": 170,
+      "kept": 0,
+      "duplicatesByUrlOrSeen": 169,
+      "duplicatesByTitle": 1,
+      "duplicatesBySeen": 0,
+      "observed": 188
+    },
+    "drafted": []
+  },
+  {
+    "runId": "2026-12-19-430434",
+    "runKey": "2026-12-19",
+    "startedAt": "2026-12-18T23:13:38.766Z",
+    "finishedAt": "2026-12-18T23:15:49.921Z",
+    "mode": "full",
+    "stats": {
+      "sources": 9,
+      "sourceFailures": 0,
+      "fetched": 190,
+      "kept": 188,
+      "duplicatesByUrlOrSeen": 0,
+      "duplicatesByTitle": 2,
+      "duplicatesBySeen": 0,
+      "observed": 188
+    },
+    "drafted": [
+      {
+        "id": "post-1797635749907-0",
+        "slug": "treasury-bill-auction-91-day-182-day-364-day-bids-explained",
+        "title": "Treasury bill auction: 91-day, 182-day, 364-day bids explained",
+        "status": "READY",
+        "verdict": "pass",
+        "writer": "llm"
+      }
+    ]
+  },
+  {
+    "runId": "2026-12-19-7757a5",
+    "runKey": "2026-12-19",
+    "startedAt": "2026-12-18T23:01:18.478Z",
+    "finishedAt": "2026-12-18T23:02:38.387Z",
+    "mode": "full",
+    "stats": {
+      "sources": 9,
+      "sourceFailures": 0,
+      "fetched": 190,
+      "kept": 188,
+      "duplicatesByUrlOrSeen": 0,
+      "duplicatesByTitle": 2,
+      "duplicatesBySeen": 0,
+      "observed": 188
+    },
+    "drafted": [
+      {
+        "id": "post-1797634958377-0",
+        "slug": "rbi-is-auctioning-36-550-crore-of-state-government-securities-on-december-22-wha",
+        "title": "RBI Is Auctioning ₹36,550 Crore of State Government Securities on December 22: What an SME Should Do About It",
+        "status": "DRAFT",
+        "verdict": "fail",
+        "writer": "llm"
+      }
+    ]
+  },
+  {
+    "runId": "2026-12-19-529d14",
+    "runKey": "2026-12-19",
+    "startedAt": "2026-12-18T22:47:13.482Z",
+    "finishedAt": "2026-12-18T22:48:29.229Z",
+    "mode": "full",
+    "stats": {
+      "sources": 9,
+      "sourceFailures": 0,
+      "fetched": 190,
+      "kept": 188,
+      "duplicatesByUrlOrSeen": 0,
+      "duplicatesByTitle": 2,
+      "duplicatesBySeen": 0,
+      "observed": 188
+    },
+    "drafted": [
+      {
+        "id": "post-1797634109218-0",
+        "slug": "auction-of-state-government-securities",
+        "title": "Auction of State Government Securities",
+        "status": "READY",
+        "verdict": "pass",
+        "writer": "template"
+      }
+    ]
+  },
+  {
+    "runId": "2026-12-19-18018a",
+    "runKey": "2026-12-19",
+    "startedAt": "2026-12-18T22:38:16.784Z",
+    "finishedAt": "2026-12-18T22:38:18.287Z",
+    "mode": "full",
+    "stats": {
+      "sources": 9,
+      "sourceFailures": 0,
+      "fetched": 190,
+      "kept": 0,
+      "duplicatesByUrlOrSeen": 188,
+      "duplicatesByTitle": 2,
+      "duplicatesBySeen": 0,
+      "observed": 190
+    },
+    "drafted": []
+  },
+  {
+    "runId": "2026-12-19-684929",
+    "runKey": "2026-12-19",
+    "startedAt": "2026-12-18T22:17:48.468Z",
+    "finishedAt": "2026-12-18T22:18:56.847Z",
+    "mode": "full",
+    "stats": {
+      "sources": 9,
+      "sourceFailures": 0,
+      "fetched": 190,
+      "kept": 188,
+      "duplicatesByUrlOrSeen": 0,
+      "duplicatesByTitle": 2,
+      "duplicatesBySeen": 0,
+      "observed": 188
+    },
+    "drafted": [
+      {
+        "id": "post-1797632336841-0",
+        "slug": "auction-of-state-government-securities",
+        "title": "Auction of State Government Securities",
+        "status": "READY",
+        "verdict": "pass",
+        "writer": "template"
+      }
+    ]
+  },
+  {
+    "runId": "2026-12-19-8cc128",
+    "runKey": "2026-12-19",
+    "startedAt": "2026-12-18T22:08:41.043Z",
+    "finishedAt": "2026-12-18T22:08:42.455Z",
+    "mode": "full",
+    "stats": {
+      "sources": 9,
+      "sourceFailures": 0,
+      "fetched": 190,
+      "kept": 0,
+      "duplicatesByUrlOrSeen": 188,
+      "duplicatesByTitle": 2,
+      "duplicatesBySeen": 0,
+      "observed": 190
+    },
+    "drafted": []
+  },
+  {
+    "runId": "2026-12-19-8849ab",
+    "runKey": "2026-12-19",
+    "startedAt": "2026-12-18T21:50:50.929Z",
+    "finishedAt": "2026-12-18T21:54:02.570Z",
+    "mode": "full",
+    "stats": {
+      "sources": 9,
+      "sourceFailures": 1,
+      "fetched": 170,
+      "kept": 2,
+      "duplicatesByUrlOrSeen": 167,
+      "duplicatesByTitle": 1,
+      "duplicatesBySeen": 0,
+      "observed": 190
+    },
+    "drafted": [
+      {
+        "id": "post-1797630744435-0",
+        "slug": "us-stocks-rise-for-third-day-but-micron-stalls-chip-rally",
+        "title": "US stocks rise for third day but Micron stalls chip rally",
+        "status": "READY",
+        "verdict": "pass",
+        "writer": "template"
+      },
+      {
+        "id": "post-1797630842559-1",
+        "slug": "dow-jones-highlights-us-stocks-extend-rally-for-third-day-as-micron-drags-on-chi",
+        "title": "Dow Jones Highlights: US stocks extend rally for third day as Micron drags on chipmakers",
+        "status": "DRAFT",
+        "verdict": "fail",
+        "writer": "template"
+      }
+    ]
+  },
+  {
+    "runId": "2026-12-19-145761",
+    "runKey": "2026-12-19",
+    "startedAt": "2026-12-18T21:17:19.211Z",
+    "finishedAt": "2026-12-18T21:17:21.067Z",
+    "mode": "full",
+    "stats": {
+      "sources": 9,
+      "sourceFailures": 0,
+      "fetched": 190,
+      "kept": 188,
+      "duplicatesByUrlOrSeen": 0,
+      "duplicatesByTitle": 2,
+      "duplicatesBySeen": 0,
+      "observed": 188
+    },
+    "drafted": [
+      {
+        "id": "post-1797628641056-0",
+        "slug": "auction-of-state-government-securities",
+        "title": "Auction of State Government Securities",
+        "status": "READY",
+        "verdict": "pass",
+        "writer": "template"
+      },
+      {
+        "id": "post-1797628641061-1",
+        "slug": "auction-of-91-day-182-day-and-364-day-treasury-bills",
+        "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+        "status": "READY",
+        "verdict": "warn",
+        "writer": "template"
+      }
+    ]
+  }
+]

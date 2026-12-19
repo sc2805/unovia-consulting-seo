@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/blog?maxDrafts=2",
+      "schedule": "30 3 * * *"
+    }
+  ]
+}
