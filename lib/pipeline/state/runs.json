@@ -1,5 +1,40 @@
 [
   {
+    "runId": "2026-12-20-c4ed32",
+    "runKey": "2026-12-20",
+    "startedAt": "2026-12-20T09:40:27.856Z",
+    "finishedAt": "2026-12-20T09:40:29.835Z",
+    "mode": "full",
+    "stats": {
+      "sources": 8,
+      "sourceFailures": 0,
+      "fetched": 170,
+      "kept": 46,
+      "duplicatesByUrlOrSeen": 122,
+      "duplicatesByTitle": 2,
+      "duplicatesBySeen": 0,
+      "observed": 215
+    },
+    "drafted": [
+      {
+        "id": "post-1797759629831-0",
+        "slug": "ftas-open-new-growth-avenues-for-india-s-electronics-digital",
+        "title": "FTAs open new growth avenues for India's electronics, digital",
+        "status": "READY",
+        "verdict": "warn",
+        "writer": "template"
+      },
+      {
+        "id": "post-1797759629834-1",
+        "slug": "swedish-trade-official-sees-fresh-india-opportunities-under-eu-trade",
+        "title": "Swedish trade official sees fresh India opportunities under EU trade",
+        "status": "READY",
+        "verdict": "warn",
+        "writer": "template"
+      }
+    ]
+  },
+  {
     "runId": "2026-12-19-4fc70b",
     "runKey": "2026-12-19",
     "startedAt": "2026-12-19T05:16:14.671Z",
