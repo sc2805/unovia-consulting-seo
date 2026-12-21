@@ -4,6 +4,242 @@
   },
   "articles": [
     {
+      "id": "post-1797851015834-1",
+      "slug": "pernod-ricard-s-indian-subsidiary-confidentially-files-for-ipo",
+      "title": "Pernod Ricard's Indian subsidiary confidentially files for IPO",
+      "excerpt": "Pernod Ricard’s Indian subsidiary has confidentially submitted draft IPO papers to India’s market regulator, a filing confirmed by a newspaper notice. Bloomberg earlier reported the listing could raise up to $1 billion, though the notice ga",
+      "category": "BUSINESS",
+      "pillar": "BUSINESS",
+      "primaryKeyword": "pernod ricards indian subsidiary confidentially",
+      "secondaryKeywords": [],
+      "searchIntent": "news-reaction",
+      "location": "India",
+      "url": "/insights/pernod-ricard-s-indian-subsidiary-confidentially-files-for-ipo",
+      "sources": [
+        "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms"
+      ],
+      "author": "Unovia Advisory Research",
+      "reviewer": "",
+      "status": "READY",
+      "publicationDate": "",
+      "updatedDate": "2026-12-21T11:03:35.834Z",
+      "date": "2026-12-21T11:03:35.834Z",
+      "readTime": "4 min read",
+      "content": "## Key Takeaways\n- Pernod Ricard's Indian subsidiary confidentially files for IPO: Reports (Economic Times).\n- Bottom line: what an Indian founder or SME should do about it.\n- Check the three points below against your own records.\n- Unovia advisors can confirm how it applies to you.\n\nIn short: Pernod Ricard’s Indian subsidiary has confidentially submitted draft IPO papers to India’s market regulator, a filing confirmed by a newspaper notice. Bloomberg earlier reported the listing could raise up to $1 billion, though the notice ga This is a business update, and the practical question is what an Indian founder or SME should do about it. The sections below cover what changed, who it affects, and what to check in your own records.\n\n## What happened?\nPernod Ricard’s Indian subsidiary has confidentially submitted draft IPO papers to India’s market regulator, a filing confirmed by a newspaper notice. Bloomberg earlier reported the listing could raise up to $1 billion, though the notice gave no further details and the company was unavailable for comment. The business has 32 brands, over 1,300 employees and 20 production sites, amid recent legal and regulatory disputes.\n\n## Why does it matter for you?\nThis is a business item. The practical question is what an Indian founder or SME should do about it.\n\n## What should you check?\n- How it affects your contracts or compliance calendar\n- Any cash-flow or funding implication\n- Whether your filings, registrations or disclosures change\n- If you are unsure, get a second opinion before acting.\n\n## What Unovia can do\nOur advisors in Kolkata review these updates against your actual filings, invoices and portfolio, and tell you whether anything changes for you.\n\n## Sources\n- [Economic Times](https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms)\n\nThis article is general information from Unovia, not professional advice for your specific situation. For a decision on your own numbers, talk to a Unovia advisor.\n\nNeed a second opinion on this? Unovia's advisors handle tax, GST, wealth and business questions every day. Book a call at https://unovia.in/contact.",
+      "fingerprint": "592b2800e5f8a81d",
+      "briefId": "592b2800e5f8a81d",
+      "promptVersion": "template-v1",
+      "model": "none",
+      "qa": {
+        "verdict": "warn",
+        "checks": [
+          {
+            "name": "seo-lint",
+            "status": "pass",
+            "detail": "title, headings, FAQ, sources and links present"
+          },
+          {
+            "name": "readability",
+            "status": "pass",
+            "detail": "avg sentence 16 words"
+          },
+          {
+            "name": "length",
+            "status": "warn",
+            "detail": "335 words (target 700–1400); template draft, needs LLM expansion"
+          },
+          {
+            "name": "originality",
+            "status": "warn",
+            "detail": "max overlap 65% with \"FTAs open new growth avenues for India's electronics, digital\""
+          },
+          {
+            "name": "legal",
+            "status": "pass",
+            "detail": "disclaimer, CTA and section requirements met"
+          },
+          {
+            "name": "geo-aeo",
+            "status": "warn",
+            "detail": "2 FAQ answers under 15 words"
+          },
+          {
+            "name": "fact",
+            "status": "warn",
+            "detail": "LLM not configured; facts need human check"
+          }
+        ],
+        "checkedAt": "2026-12-21T11:03:35.834Z"
+      },
+      "faq": [
+        {
+          "q": "What happened?",
+          "a": "Pernod Ricard’s Indian subsidiary has confidentially submitted draft IPO papers to India’s market regulator, a filing confirmed by a newspaper notice. Bloomberg earlier reported the listing could raise up to $1 billion, though the notice ga"
+        },
+        {
+          "q": "Who is affected?",
+          "a": "Anyone dealing with business matters: what an Indian founder or SME should do about it."
+        },
+        {
+          "q": "What should I do next?",
+          "a": "Check the official notification, then confirm with an advisor before changing filings or investments."
+        },
+        {
+          "q": "Where can I read the original?",
+          "a": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms"
+        }
+      ],
+      "internalLinks": [
+        {
+          "title": "The Complete GST Annual Return Filing Checklist",
+          "slug": "gst-annual-return-filing-checklist"
+        },
+        {
+          "title": "Creating a Financial Plan That Works Through Market Cycles",
+          "slug": "financial-plan-through-market-cycles"
+        },
+        {
+          "title": "Wealth Preservation Strategies in Volatile Markets",
+          "slug": "wealth-preservation-volatile-markets"
+        },
+        {
+          "title": "Scaling Your Business: A Strategic Framework for 2024",
+          "slug": "scaling-business-strategic-framework"
+        },
+        {
+          "title": "NRI Taxation in India: Income, Property & Investments",
+          "slug": "nri-taxation-guide-india"
+        }
+      ],
+      "provenance": [
+        {
+          "source": "Economic Times",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms",
+          "fetchedAt": "2026-12-21T11:03:35.834Z"
+        }
+      ],
+      "writer": "template",
+      "batchId": "2026-12-21"
+    },
+    {
+      "id": "post-1797851015830-0",
+      "slug": "three-trade-deals-to-open-access-to-60-trillion-market-piyush-goyal",
+      "title": "Three trade deals to open access to $60 trillion market: Piyush Goyal",
+      "excerpt": "India's three major trade agreements with the United States, the European Union and Canada will open access to markets with a combined economic value of more than USD 60 trillion, nearly half of global GDP, Commerce and Industry Minister Pi",
+      "category": "BUSINESS",
+      "pillar": "BUSINESS",
+      "primaryKeyword": "three trade deals open access",
+      "secondaryKeywords": [],
+      "searchIntent": "news-reaction",
+      "location": "India",
+      "url": "/insights/three-trade-deals-to-open-access-to-60-trillion-market-piyush-goyal",
+      "sources": [
+        "https://www.business-standard.com/economy/news/three-trade-deals-to-open-access-to-60-trillion-market-piyush-goyal-126122100615_1.html"
+      ],
+      "author": "Unovia Advisory Research",
+      "reviewer": "",
+      "status": "READY",
+      "publicationDate": "",
+      "updatedDate": "2026-12-21T11:03:35.830Z",
+      "date": "2026-12-21T11:03:35.830Z",
+      "readTime": "4 min read",
+      "content": "## Key Takeaways\n- Three trade deals to open access to $60 trillion market: Piyush Goyal (Business Standard).\n- Bottom line: what an Indian founder or SME should do about it.\n- Check the three points below against your own records.\n- Unovia advisors can confirm how it applies to you.\n\nIn short: India's three major trade agreements with the United States, the European Union and Canada will open access to markets with a combined economic value of more than USD 60 trillion, nearly half of global GDP, Commerce and Industry Minister Pi This is a business update, and the practical question is what an Indian founder or SME should do about it. The sections below cover what changed, who it affects, and what to check in your own records.\n\n## What happened?\nIndia's three major trade agreements with the United States, the European Union and Canada will open access to markets with a combined economic value of more than USD 60 trillion, nearly half of global GDP, Commerce and Industry Minister Piyush Goyal told the Rajya Sabha, describing the agreements as a major expansion of the country's global economic engagement.\n\n## The details\nAnnounced or concluded within a span of five days, the three agreements are expected to create significant export opportunities for Indian manufacturers, farmers, fishermen, MSMEs and service providers, particularly in labour-intensive sectors, while protecting sensitive domestic industries, Goyal said in a suo motu statement.\n\nThe three developments include the announcement of the conclusion of negotiations for the India-Canada Comprehensive Economic Partnership Agreement (CEPA) on December 12, the substantial conclusion of the India-US Interim Bilateral Trade Agreement on December 14, and the signing of the India-European ..\n\n## Why does it matter for you?\nThis is a business item. The practical question is what an Indian founder or SME should do about it.\n\n## What should you check?\n- How it affects your contracts or compliance calendar\n- Any cash-flow or funding implication\n- Whether your filings, registrations or disclosures change\n- If you are unsure, get a second opinion before acting.\n\n## What Unovia can do\nOur advisors in Kolkata review these updates against your actual filings, invoices and portfolio, and tell you whether anything changes for you.\n\n## Sources\n- [Business Standard](https://www.business-standard.com/economy/news/three-trade-deals-to-open-access-to-60-trillion-market-piyush-goyal-126122100615_1.html)\n\nThis article is general information from Unovia, not professional advice for your specific situation. For a decision on your own numbers, talk to a Unovia advisor.\n\nNeed a second opinion on this? Unovia's advisors handle tax, GST, wealth and business questions every day. Book a call at https://unovia.in/contact.",
+      "fingerprint": "f24dabf21a7c03ba",
+      "briefId": "f24dabf21a7c03ba",
+      "promptVersion": "template-v1",
+      "model": "none",
+      "qa": {
+        "verdict": "warn",
+        "checks": [
+          {
+            "name": "seo-lint",
+            "status": "pass",
+            "detail": "title, headings, FAQ, sources and links present"
+          },
+          {
+            "name": "readability",
+            "status": "warn",
+            "detail": "4 sentences over 40 words"
+          },
+          {
+            "name": "length",
+            "status": "warn",
+            "detail": "425 words (target 700–1400); template draft, needs LLM expansion"
+          },
+          {
+            "name": "originality",
+            "status": "warn",
+            "detail": "max overlap 64% with \"FTAs open new growth avenues for India's electronics, digital\""
+          },
+          {
+            "name": "legal",
+            "status": "pass",
+            "detail": "disclaimer, CTA and section requirements met"
+          },
+          {
+            "name": "geo-aeo",
+            "status": "warn",
+            "detail": "2 FAQ answers under 15 words"
+          },
+          {
+            "name": "fact",
+            "status": "warn",
+            "detail": "LLM not configured; facts need human check"
+          }
+        ],
+        "checkedAt": "2026-12-21T11:03:35.830Z"
+      },
+      "faq": [
+        {
+          "q": "What happened?",
+          "a": "India's three major trade agreements with the United States, the European Union and Canada will open access to markets with a combined economic value of more than USD 60 trillion, nearly half of global GDP, Commerce and Industry Minister Pi"
+        },
+        {
+          "q": "Who is affected?",
+          "a": "Anyone dealing with business matters: what an Indian founder or SME should do about it."
+        },
+        {
+          "q": "What should I do next?",
+          "a": "Check the official notification, then confirm with an advisor before changing filings or investments."
+        },
+        {
+          "q": "Where can I read the original?",
+          "a": "https://www.business-standard.com/economy/news/three-trade-deals-to-open-access-to-60-trillion-market-piyush-goyal-126122100615_1.html"
+        }
+      ],
+      "internalLinks": [
+        {
+          "title": "The Complete GST Annual Return Filing Checklist",
+          "slug": "gst-annual-return-filing-checklist"
+        },
+        {
+          "title": "Creating a Financial Plan That Works Through Market Cycles",
+          "slug": "financial-plan-through-market-cycles"
+        },
+        {
+          "title": "Wealth Preservation Strategies in Volatile Markets",
+          "slug": "wealth-preservation-volatile-markets"
+        },
+        {
+          "title": "Scaling Your Business: A Strategic Framework for 2024",
+          "slug": "scaling-business-strategic-framework"
+        },
+        {
+          "title": "NRI Taxation in India: Income, Property & Investments",
+          "slug": "nri-taxation-guide-india"
+        }
+      ],
+      "provenance": [
+        {
+          "source": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/three-trade-deals-to-open-access-to-60-trillion-market-piyush-goyal-126122100615_1.html",
+          "fetchedAt": "2026-12-21T11:03:35.830Z"
+        }
+      ],
+      "writer": "template",
+      "batchId": "2026-12-21"
+    },
+    {
       "id": "post-1797759629834-1",
       "slug": "swedish-trade-official-sees-fresh-india-opportunities-under-eu-trade",
       "title": "Swedish trade official sees fresh India opportunities under EU trade",
@@ -1266,6 +1502,24 @@
     }
   ],
   "researchLogs": [
+    {
+      "id": "log-post-1797851015834-1",
+      "date": "2026-12-21T11:03:35.834Z",
+      "source": "Economic Times",
+      "title": "Pernod Ricard's Indian subsidiary confidentially files for IPO: Reports",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms",
+      "status": "VERIFIED",
+      "notes": "pipeline 2026-12-21-82c105: warn (length, originality, geo-aeo, fact)"
+    },
+    {
+      "id": "log-post-1797851015830-0",
+      "date": "2026-12-21T11:03:35.830Z",
+      "source": "Business Standard",
+      "title": "Three trade deals to open access to $60 trillion market: Piyush Goyal",
+      "url": "https://www.business-standard.com/economy/news/three-trade-deals-to-open-access-to-60-trillion-market-piyush-goyal-126122100615_1.html",
+      "status": "VERIFIED",
+      "notes": "pipeline 2026-12-21-82c105: warn (readability, length, originality, geo-aeo, fact)"
+    },
     {
       "id": "log-post-1797759629834-1",
       "date": "2026-12-20T09:40:29.834Z",

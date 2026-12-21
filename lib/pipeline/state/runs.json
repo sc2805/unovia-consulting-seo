@@ -1,5 +1,40 @@
 [
   {
+    "runId": "2026-12-21-82c105",
+    "runKey": "2026-12-21",
+    "startedAt": "2026-12-21T11:03:33.602Z",
+    "finishedAt": "2026-12-21T11:03:35.835Z",
+    "mode": "full",
+    "stats": {
+      "sources": 8,
+      "sourceFailures": 0,
+      "fetched": 170,
+      "kept": 59,
+      "duplicatesByUrlOrSeen": 102,
+      "duplicatesByTitle": 9,
+      "duplicatesBySeen": 0,
+      "observed": 274
+    },
+    "drafted": [
+      {
+        "id": "post-1797851015830-0",
+        "slug": "three-trade-deals-to-open-access-to-60-trillion-market-piyush-goyal",
+        "title": "Three trade deals to open access to $60 trillion market: Piyush Goyal",
+        "status": "READY",
+        "verdict": "warn",
+        "writer": "template"
+      },
+      {
+        "id": "post-1797851015834-1",
+        "slug": "pernod-ricard-s-indian-subsidiary-confidentially-files-for-ipo",
+        "title": "Pernod Ricard's Indian subsidiary confidentially files for IPO",
+        "status": "READY",
+        "verdict": "warn",
+        "writer": "template"
+      }
+    ]
+  },
+  {
     "runId": "2026-12-20-c4ed32",
     "runKey": "2026-12-20",
     "startedAt": "2026-12-20T09:40:27.856Z",
