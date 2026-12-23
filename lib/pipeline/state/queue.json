@@ -78,5 +78,21 @@
     "status": "READY",
     "score": 71,
     "createdAt": "2026-12-22T10:39:22.180Z"
+  },
+  {
+    "briefId": "c300169bd8609ae8",
+    "postId": "post-1798022503223-0",
+    "slug": "underwriting-auction-for-sale-of-government-securities",
+    "status": "DRAFT",
+    "score": 75,
+    "createdAt": "2026-12-23T10:41:43.223Z"
+  },
+  {
+    "briefId": "f8cdeac855c233c2",
+    "postId": "post-1798022503228-1",
+    "slug": "treasury-bills-full-auction-result",
+    "status": "READY",
+    "score": 65,
+    "createdAt": "2026-12-23T10:41:43.228Z"
   }
 ]
