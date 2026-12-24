@@ -1,5 +1,40 @@
 [
   {
+    "runId": "2026-12-24-da90e4",
+    "runKey": "2026-12-24",
+    "startedAt": "2026-12-24T10:49:29.816Z",
+    "finishedAt": "2026-12-24T10:49:32.092Z",
+    "mode": "full",
+    "stats": {
+      "sources": 8,
+      "sourceFailures": 0,
+      "fetched": 170,
+      "kept": 63,
+      "duplicatesByUrlOrSeen": 92,
+      "duplicatesByTitle": 15,
+      "duplicatesBySeen": 0,
+      "observed": 497
+    },
+    "drafted": [
+      {
+        "id": "post-1798109372085-0",
+        "slug": "have-you-got-two-pan-cards-penalty-rules-and-how-to-cancel",
+        "title": "Have you got two PAN cards? Penalty, rules and how to cancel",
+        "status": "READY",
+        "verdict": "warn",
+        "writer": "template"
+      },
+      {
+        "id": "post-1798109372090-1",
+        "slug": "sebi-s-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter",
+        "title": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter",
+        "status": "DRAFT",
+        "verdict": "fail",
+        "writer": "template"
+      }
+    ]
+  },
+  {
     "runId": "2026-12-23-8f44f3",
     "runKey": "2026-12-23",
     "startedAt": "2026-12-23T10:41:40.802Z",

@@ -4,6 +4,242 @@
   },
   "articles": [
     {
+      "id": "post-1798109372090-1",
+      "slug": "sebi-s-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter",
+      "title": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter",
+      "excerpt": "A business brief on: Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
+      "category": "BUSINESS",
+      "pillar": "BUSINESS",
+      "primaryKeyword": "sebis rule reset relief overhaul",
+      "secondaryKeywords": [],
+      "searchIntent": "news-reaction",
+      "location": "India",
+      "url": "/insights/sebi-s-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter",
+      "sources": [
+        "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms"
+      ],
+      "author": "Unovia Advisory Research",
+      "reviewer": "",
+      "status": "DRAFT",
+      "publicationDate": "",
+      "updatedDate": "2026-12-24T10:49:32.090Z",
+      "date": "2026-12-24T10:49:32.090Z",
+      "readTime": "4 min read",
+      "content": "## Key Takeaways\n- Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained (Economic Times).\n- Bottom line: what an Indian founder or SME should do about it.\n- Check the three points below against your own records.\n- Unovia advisors can confirm how it applies to you.\n\nIn short: Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained This is a business update, and the practical question is what an Indian founder or SME should do about it. The sections below cover what changed, who it affects, and what to check in your own records.\n\n## What happened?\nSebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained\n\n## Why does it matter for you?\nThis is a business item. The practical question is what an Indian founder or SME should do about it.\n\n## What should you check?\n- How it affects your contracts or compliance calendar\n- Any cash-flow or funding implication\n- Whether your filings, registrations or disclosures change\n- If you are unsure, get a second opinion before acting.\n\n## What Unovia can do\nOur advisors in Kolkata review these updates against your actual filings, invoices and portfolio, and tell you whether anything changes for you.\n\n## Sources\n- [Economic Times](https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms)\n\nThis article is general information from Unovia, not professional advice for your specific situation. For a decision on your own numbers, talk to a Unovia advisor.\n\nNeed a second opinion on this? Unovia's advisors handle tax, GST, wealth and business questions every day. Book a call at https://unovia.in/contact.",
+      "fingerprint": "4bc0d7c345311621",
+      "briefId": "4bc0d7c345311621",
+      "promptVersion": "template-v1",
+      "model": "none",
+      "qa": {
+        "verdict": "fail",
+        "checks": [
+          {
+            "name": "seo-lint",
+            "status": "warn",
+            "detail": "primary keyword not in title; keyword missing from opening"
+          },
+          {
+            "name": "readability",
+            "status": "pass",
+            "detail": "avg sentence 13 words"
+          },
+          {
+            "name": "length",
+            "status": "warn",
+            "detail": "268 words (target 700–1400); template draft, needs LLM expansion"
+          },
+          {
+            "name": "originality",
+            "status": "fail",
+            "detail": "max overlap 86% with \"Pernod Ricard's Indian subsidiary confidentially files for IPO\""
+          },
+          {
+            "name": "legal",
+            "status": "pass",
+            "detail": "disclaimer, CTA and section requirements met"
+          },
+          {
+            "name": "geo-aeo",
+            "status": "warn",
+            "detail": "3 FAQ answers under 15 words; opening answer shorter than 25 words"
+          },
+          {
+            "name": "fact",
+            "status": "warn",
+            "detail": "LLM not configured; facts need human check"
+          }
+        ],
+        "checkedAt": "2026-12-24T10:49:32.090Z"
+      },
+      "faq": [
+        {
+          "q": "What happened?",
+          "a": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained"
+        },
+        {
+          "q": "Who is affected?",
+          "a": "Anyone dealing with business matters: what an Indian founder or SME should do about it."
+        },
+        {
+          "q": "What should I do next?",
+          "a": "Check the official notification, then confirm with an advisor before changing filings or investments."
+        },
+        {
+          "q": "Where can I read the original?",
+          "a": "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms"
+        }
+      ],
+      "internalLinks": [
+        {
+          "title": "The Complete GST Annual Return Filing Checklist",
+          "slug": "gst-annual-return-filing-checklist"
+        },
+        {
+          "title": "Creating a Financial Plan That Works Through Market Cycles",
+          "slug": "financial-plan-through-market-cycles"
+        },
+        {
+          "title": "Wealth Preservation Strategies in Volatile Markets",
+          "slug": "wealth-preservation-volatile-markets"
+        },
+        {
+          "title": "Scaling Your Business: A Strategic Framework for 2024",
+          "slug": "scaling-business-strategic-framework"
+        },
+        {
+          "title": "NRI Taxation in India: Income, Property & Investments",
+          "slug": "nri-taxation-guide-india"
+        }
+      ],
+      "provenance": [
+        {
+          "source": "Economic Times",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms",
+          "fetchedAt": "2026-12-24T10:49:32.090Z"
+        }
+      ],
+      "writer": "template",
+      "batchId": "2026-12-24"
+    },
+    {
+      "id": "post-1798109372085-0",
+      "slug": "have-you-got-two-pan-cards-penalty-rules-and-how-to-cancel",
+      "title": "Have you got two PAN cards? Penalty, rules and how to cancel",
+      "excerpt": "Holding more than one PAN card can cost you ₹10,000 under Section 272B. Learn why it happens, what the law says and how to surrender the extra PAN.",
+      "category": "WEALTH",
+      "pillar": "WEALTH",
+      "primaryKeyword": "have cards penalty rules cancel",
+      "secondaryKeywords": [],
+      "searchIntent": "informational",
+      "location": "India",
+      "url": "/insights/have-you-got-two-pan-cards-penalty-rules-and-how-to-cancel",
+      "sources": [
+        "https://economictimes.indiatimes.com/wealth/plan/have-you-got-two-pan-cards-penalty-rules-and-how-to-cancel-the-extra-one/slideshow/137002990.cms"
+      ],
+      "author": "Unovia Advisory Research",
+      "reviewer": "",
+      "status": "READY",
+      "publicationDate": "",
+      "updatedDate": "2026-12-24T10:49:32.085Z",
+      "date": "2026-12-24T10:49:32.085Z",
+      "readTime": "4 min read",
+      "content": "## Key Takeaways\n- Have you got two PAN cards? Penalty, rules and how to cancel the extra one (Economic Times Wealth).\n- Bottom line: what an investor or saver should do about it.\n- Check the three points below against your own records.\n- Unovia advisors can confirm how it applies to you.\n\nIn short: Holding more than one PAN card can cost you ₹10,000 under Section 272B. Learn why it happens, what the law says and how to surrender the extra PAN. This is a wealth update, and the practical question is what an investor or saver should do about it. The sections below cover what changed, who it affects, and what to check in your own records.\n\n## What happened?\nHolding more than one PAN card can cost you ₹10,000 under Section 272B. Learn why it happens, what the law says and how to surrender the extra PAN.\n\n## Why does it matter for you?\nThis is a wealth item. The practical question is what an investor or saver should do about it.\n\n## What should you check?\n- How it affects your allocation or SIPs\n- Any interest-rate or valuation effect on your holdings\n- Whether your goals or timelines change\n- If you are unsure, get a second opinion before acting.\n\n## What Unovia can do\nOur advisors in Kolkata review these updates against your actual filings, invoices and portfolio, and tell you whether anything changes for you.\n\n## Sources\n- [Economic Times Wealth](https://economictimes.indiatimes.com/wealth/plan/have-you-got-two-pan-cards-penalty-rules-and-how-to-cancel-the-extra-one/slideshow/137002990.cms)\n\nThis article is general information from Unovia, not professional advice for your specific situation. For a decision on your own numbers, talk to a Unovia advisor.\n\nNeed a second opinion on this? Unovia's advisors handle tax, GST, wealth and business questions every day. Book a call at https://unovia.in/contact.",
+      "fingerprint": "f05ac9bdaeeaaadc",
+      "briefId": "f05ac9bdaeeaaadc",
+      "promptVersion": "template-v1",
+      "model": "none",
+      "qa": {
+        "verdict": "warn",
+        "checks": [
+          {
+            "name": "seo-lint",
+            "status": "pass",
+            "detail": "title, headings, FAQ, sources and links present"
+          },
+          {
+            "name": "readability",
+            "status": "pass",
+            "detail": "avg sentence 13 words"
+          },
+          {
+            "name": "length",
+            "status": "warn",
+            "detail": "297 words (target 1100–2200); template draft, needs LLM expansion"
+          },
+          {
+            "name": "originality",
+            "status": "warn",
+            "detail": "max overlap 69% with \"Pernod Ricard's Indian subsidiary confidentially files for IPO\""
+          },
+          {
+            "name": "legal",
+            "status": "pass",
+            "detail": "disclaimer, CTA and section requirements met"
+          },
+          {
+            "name": "geo-aeo",
+            "status": "warn",
+            "detail": "3 FAQ answers under 15 words"
+          },
+          {
+            "name": "fact",
+            "status": "warn",
+            "detail": "LLM not configured; facts need human check"
+          }
+        ],
+        "checkedAt": "2026-12-24T10:49:32.085Z"
+      },
+      "faq": [
+        {
+          "q": "What happened?",
+          "a": "Holding more than one PAN card can cost you ₹10,000 under Section 272B. Learn why it happens, what the law says and how to surrender the extra PAN."
+        },
+        {
+          "q": "Who is affected?",
+          "a": "Anyone dealing with wealth matters: what an investor or saver should do about it."
+        },
+        {
+          "q": "What should I do next?",
+          "a": "Check the official notification, then confirm with an advisor before changing filings or investments."
+        },
+        {
+          "q": "Where can I read the original?",
+          "a": "https://economictimes.indiatimes.com/wealth/plan/have-you-got-two-pan-cards-penalty-rules-and-how-to-cancel-the-extra-one/slideshow/137002990.cms"
+        }
+      ],
+      "internalLinks": [
+        {
+          "title": "The Complete GST Annual Return Filing Checklist",
+          "slug": "gst-annual-return-filing-checklist"
+        },
+        {
+          "title": "Creating a Financial Plan That Works Through Market Cycles",
+          "slug": "financial-plan-through-market-cycles"
+        },
+        {
+          "title": "Wealth Preservation Strategies in Volatile Markets",
+          "slug": "wealth-preservation-volatile-markets"
+        },
+        {
+          "title": "Scaling Your Business: A Strategic Framework for 2024",
+          "slug": "scaling-business-strategic-framework"
+        },
+        {
+          "title": "NRI Taxation in India: Income, Property & Investments",
+          "slug": "nri-taxation-guide-india"
+        }
+      ],
+      "provenance": [
+        {
+          "source": "Economic Times Wealth",
+          "url": "https://economictimes.indiatimes.com/wealth/plan/have-you-got-two-pan-cards-penalty-rules-and-how-to-cancel-the-extra-one/slideshow/137002990.cms",
+          "fetchedAt": "2026-12-24T10:49:32.085Z"
+        }
+      ],
+      "writer": "template",
+      "batchId": "2026-12-24"
+    },
+    {
       "id": "post-1798022503228-1",
       "slug": "treasury-bills-full-auction-result",
       "title": "Treasury Bills: Full Auction Result",
@@ -1974,6 +2210,24 @@
     }
   ],
   "researchLogs": [
+    {
+      "id": "log-post-1798109372090-1",
+      "date": "2026-12-24T10:49:32.090Z",
+      "source": "Economic Times",
+      "title": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms",
+      "status": "FLAGGED",
+      "notes": "pipeline 2026-12-24-da90e4: fail (seo-lint, length, originality, geo-aeo, fact)"
+    },
+    {
+      "id": "log-post-1798109372085-0",
+      "date": "2026-12-24T10:49:32.085Z",
+      "source": "Economic Times Wealth",
+      "title": "Have you got two PAN cards? Penalty, rules and how to cancel the extra one",
+      "url": "https://economictimes.indiatimes.com/wealth/plan/have-you-got-two-pan-cards-penalty-rules-and-how-to-cancel-the-extra-one/slideshow/137002990.cms",
+      "status": "VERIFIED",
+      "notes": "pipeline 2026-12-24-da90e4: warn (length, originality, geo-aeo, fact)"
+    },
     {
       "id": "log-post-1798022503228-1",
       "date": "2026-12-23T10:41:43.228Z",

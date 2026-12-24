@@ -94,5 +94,21 @@
     "status": "READY",
     "score": 65,
     "createdAt": "2026-12-23T10:41:43.228Z"
+  },
+  {
+    "briefId": "f05ac9bdaeeaaadc",
+    "postId": "post-1798109372085-0",
+    "slug": "have-you-got-two-pan-cards-penalty-rules-and-how-to-cancel",
+    "status": "READY",
+    "score": 68,
+    "createdAt": "2026-12-24T10:49:32.085Z"
+  },
+  {
+    "briefId": "4bc0d7c345311621",
+    "postId": "post-1798109372090-1",
+    "slug": "sebi-s-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter",
+    "status": "DRAFT",
+    "score": 64,
+    "createdAt": "2026-12-24T10:49:32.090Z"
   }
 ]
