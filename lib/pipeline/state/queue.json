@@ -110,5 +110,21 @@
     "status": "DRAFT",
     "score": 64,
     "createdAt": "2026-12-24T10:49:32.090Z"
+  },
+  {
+    "briefId": "e402c1cf89aa7b75",
+    "postId": "post-1798196285164-0",
+    "slug": "bank-of-india-cyber-incident-what-should-you-do-if-your-account",
+    "status": "READY",
+    "score": 65,
+    "createdAt": "2026-12-25T10:58:05.164Z"
+  },
+  {
+    "briefId": "2257a018aedf12de",
+    "postId": "post-1798196285167-1",
+    "slug": "india-s-urban-poverty-declines-from-39-7-in-2011-to-8-6-in-2023",
+    "status": "READY",
+    "score": 64,
+    "createdAt": "2026-12-25T10:58:05.167Z"
   }
 ]

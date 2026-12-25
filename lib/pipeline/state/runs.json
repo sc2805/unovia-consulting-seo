@@ -1,5 +1,40 @@
 [
   {
+    "runId": "2026-12-25-f46c46",
+    "runKey": "2026-12-25",
+    "startedAt": "2026-12-25T10:58:03.017Z",
+    "finishedAt": "2026-12-25T10:58:05.168Z",
+    "mode": "full",
+    "stats": {
+      "sources": 8,
+      "sourceFailures": 0,
+      "fetched": 170,
+      "kept": 72,
+      "duplicatesByUrlOrSeen": 88,
+      "duplicatesByTitle": 10,
+      "duplicatesBySeen": 0,
+      "observed": 569
+    },
+    "drafted": [
+      {
+        "id": "post-1798196285164-0",
+        "slug": "bank-of-india-cyber-incident-what-should-you-do-if-your-account",
+        "title": "Bank of India cyber incident: What should you do if your account",
+        "status": "READY",
+        "verdict": "warn",
+        "writer": "template"
+      },
+      {
+        "id": "post-1798196285167-1",
+        "slug": "india-s-urban-poverty-declines-from-39-7-in-2011-to-8-6-in-2023",
+        "title": "India's urban poverty declines from 39.7% in 2011 to 8.6% in 2023",
+        "status": "READY",
+        "verdict": "warn",
+        "writer": "template"
+      }
+    ]
+  },
+  {
     "runId": "2026-12-24-da90e4",
     "runKey": "2026-12-24",
     "startedAt": "2026-12-24T10:49:29.816Z",
