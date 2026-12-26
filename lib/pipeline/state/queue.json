@@ -126,5 +126,21 @@
     "status": "READY",
     "score": 64,
     "createdAt": "2026-12-25T10:58:05.167Z"
+  },
+  {
+    "briefId": "ad0d681355d274e4",
+    "postId": "post-1798281002866-0",
+    "slug": "big-relief-for-employers-and-trusts-epfo-extends-provident-fund",
+    "status": "READY",
+    "score": 66,
+    "createdAt": "2026-12-26T10:30:02.866Z"
+  },
+  {
+    "briefId": "3242afb566ebb2a4",
+    "postId": "post-1798281002871-1",
+    "slug": "14-years-after-booking-a-flat-in-kolkata-woman-still-awaits",
+    "status": "READY",
+    "score": 60,
+    "createdAt": "2026-12-26T10:30:02.871Z"
   }
 ]

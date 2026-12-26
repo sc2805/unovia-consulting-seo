@@ -1,5 +1,40 @@
 [
   {
+    "runId": "2026-12-26-a85715",
+    "runKey": "2026-12-26",
+    "startedAt": "2026-12-26T10:30:00.483Z",
+    "finishedAt": "2026-12-26T10:30:02.873Z",
+    "mode": "full",
+    "stats": {
+      "sources": 8,
+      "sourceFailures": 0,
+      "fetched": 170,
+      "kept": 38,
+      "duplicatesByUrlOrSeen": 121,
+      "duplicatesByTitle": 11,
+      "duplicatesBySeen": 0,
+      "observed": 607
+    },
+    "drafted": [
+      {
+        "id": "post-1798281002866-0",
+        "slug": "big-relief-for-employers-and-trusts-epfo-extends-provident-fund",
+        "title": "Big relief for employers and trusts: EPFO extends provident fund",
+        "status": "READY",
+        "verdict": "warn",
+        "writer": "template"
+      },
+      {
+        "id": "post-1798281002871-1",
+        "slug": "14-years-after-booking-a-flat-in-kolkata-woman-still-awaits",
+        "title": "14 years after booking a flat in Kolkata, woman still awaits",
+        "status": "READY",
+        "verdict": "warn",
+        "writer": "template"
+      }
+    ]
+  },
+  {
     "runId": "2026-12-25-f46c46",
     "runKey": "2026-12-25",
     "startedAt": "2026-12-25T10:58:03.017Z",
