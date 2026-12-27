@@ -142,5 +142,21 @@
     "status": "READY",
     "score": 60,
     "createdAt": "2026-12-26T10:30:02.871Z"
+  },
+  {
+    "briefId": "e9d9f63be9185958",
+    "postId": "post-1798367930186-0",
+    "slug": "govt-plans-nationwide-fta-outreach-from-january-5-to-boost-export",
+    "status": "READY",
+    "score": 65,
+    "createdAt": "2026-12-27T10:38:50.186Z"
+  },
+  {
+    "briefId": "c8d1d2ce26cebb5f",
+    "postId": "post-1798367930192-1",
+    "slug": "delhi-hc-overturns-rent-controller-s-order-rejecting-eviction-plea",
+    "status": "READY",
+    "score": 64,
+    "createdAt": "2026-12-27T10:38:50.192Z"
   }
 ]
