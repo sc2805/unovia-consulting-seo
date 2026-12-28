@@ -158,5 +158,21 @@
     "status": "READY",
     "score": 64,
     "createdAt": "2026-12-27T10:38:50.192Z"
+  },
+  {
+    "briefId": "671ae6d68047e6b3",
+    "postId": "post-1798459866643-0",
+    "slug": "reserve-bank-of-india-imposes-monetary-penalty-on-udhamsinghnagar",
+    "status": "READY",
+    "score": 84,
+    "createdAt": "2026-12-28T12:11:06.643Z"
+  },
+  {
+    "briefId": "040e329b3584468f",
+    "postId": "post-1798459866648-1",
+    "slug": "reserve-bank-of-india-imposes-monetary-penalty-on-up-money-limited",
+    "status": "DRAFT",
+    "score": 81,
+    "createdAt": "2026-12-28T12:11:06.648Z"
   }
 ]
