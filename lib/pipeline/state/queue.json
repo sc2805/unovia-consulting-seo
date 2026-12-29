@@ -174,5 +174,21 @@
     "status": "DRAFT",
     "score": 81,
     "createdAt": "2026-12-28T12:11:06.648Z"
+  },
+  {
+    "briefId": "be72362ff2efdf95",
+    "postId": "post-1798543779400-0",
+    "slug": "rbi-issues-amendment-directions-for-entity-wise-digital-banking",
+    "status": "DRAFT",
+    "score": 71,
+    "createdAt": "2026-12-29T11:29:39.400Z"
+  },
+  {
+    "briefId": "4bde963f1de5bb05",
+    "postId": "post-1798543779406-1",
+    "slug": "rbi-issues-amendment-directions-for-reserve-bank-of-india",
+    "status": "DRAFT",
+    "score": 69,
+    "createdAt": "2026-12-29T11:29:39.406Z"
   }
 ]
