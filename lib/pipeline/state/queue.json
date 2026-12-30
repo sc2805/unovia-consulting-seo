@@ -190,5 +190,21 @@
     "status": "DRAFT",
     "score": 69,
     "createdAt": "2026-12-29T11:29:39.406Z"
+  },
+  {
+    "briefId": "e99c4de402e4114d",
+    "postId": "post-1798628845801-0",
+    "slug": "rbi-imposes-monetary-penalty-on-shri-chatrapati-shivaji-maharaj",
+    "status": "DRAFT",
+    "score": 81,
+    "createdAt": "2026-12-30T11:07:25.801Z"
+  },
+  {
+    "briefId": "2f455f7651e7f5ff",
+    "postId": "post-1798628845806-1",
+    "slug": "rbi-imposes-monetary-penalty-on-the-belagavi-district-central",
+    "status": "DRAFT",
+    "score": 78,
+    "createdAt": "2026-12-30T11:07:25.806Z"
   }
 ]

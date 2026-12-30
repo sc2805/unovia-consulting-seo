@@ -1,5 +1,40 @@
 [
   {
+    "runId": "2026-12-30-8a34bf",
+    "runKey": "2026-12-30",
+    "startedAt": "2026-12-30T11:07:22.540Z",
+    "finishedAt": "2026-12-30T11:07:25.808Z",
+    "mode": "full",
+    "stats": {
+      "sources": 8,
+      "sourceFailures": 0,
+      "fetched": 170,
+      "kept": 79,
+      "duplicatesByUrlOrSeen": 81,
+      "duplicatesByTitle": 10,
+      "duplicatesBySeen": 0,
+      "observed": 862
+    },
+    "drafted": [
+      {
+        "id": "post-1798628845801-0",
+        "slug": "rbi-imposes-monetary-penalty-on-shri-chatrapati-shivaji-maharaj",
+        "title": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj",
+        "status": "DRAFT",
+        "verdict": "fail",
+        "writer": "template"
+      },
+      {
+        "id": "post-1798628845806-1",
+        "slug": "rbi-imposes-monetary-penalty-on-the-belagavi-district-central",
+        "title": "RBI imposes monetary penalty on The Belagavi District Central",
+        "status": "DRAFT",
+        "verdict": "fail",
+        "writer": "template"
+      }
+    ]
+  },
+  {
     "runId": "2026-12-29-e456a5",
     "runKey": "2026-12-29",
     "startedAt": "2026-12-29T11:29:37.571Z",
