@@ -206,5 +206,21 @@
     "status": "DRAFT",
     "score": 78,
     "createdAt": "2026-12-30T11:07:25.806Z"
+  },
+  {
+    "briefId": "756d190856a1014e",
+    "postId": "post-1798716406800-0",
+    "slug": "scheduled-banks-statement-of-position-in-india-as-on-december-15",
+    "status": "READY",
+    "score": 80,
+    "createdAt": "2026-12-31T11:26:46.800Z"
+  },
+  {
+    "briefId": "f79fc17d85573f81",
+    "postId": "post-1798716406808-1",
+    "slug": "cross-border-and-fx-services-structured-customer-service-interface",
+    "status": "READY",
+    "score": 74,
+    "createdAt": "2026-12-31T11:26:46.808Z"
   }
 ]

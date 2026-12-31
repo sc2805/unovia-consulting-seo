@@ -1,5 +1,40 @@
 [
   {
+    "runId": "2026-12-31-2e760d",
+    "runKey": "2026-12-31",
+    "startedAt": "2026-12-31T11:26:43.860Z",
+    "finishedAt": "2026-12-31T11:26:46.811Z",
+    "mode": "full",
+    "stats": {
+      "sources": 8,
+      "sourceFailures": 0,
+      "fetched": 170,
+      "kept": 77,
+      "duplicatesByUrlOrSeen": 80,
+      "duplicatesByTitle": 13,
+      "duplicatesBySeen": 0,
+      "observed": 939
+    },
+    "drafted": [
+      {
+        "id": "post-1798716406800-0",
+        "slug": "scheduled-banks-statement-of-position-in-india-as-on-december-15",
+        "title": "Scheduled Banks’ Statement of Position in India as on December 15",
+        "status": "READY",
+        "verdict": "warn",
+        "writer": "template"
+      },
+      {
+        "id": "post-1798716406808-1",
+        "slug": "cross-border-and-fx-services-structured-customer-service-interface",
+        "title": "Cross-border and FX services – Structured Customer Service interface",
+        "status": "READY",
+        "verdict": "warn",
+        "writer": "template"
+      }
+    ]
+  },
+  {
     "runId": "2026-12-30-8a34bf",
     "runKey": "2026-12-30",
     "startedAt": "2026-12-30T11:07:22.540Z",
