@@ -222,5 +222,21 @@
     "status": "READY",
     "score": 74,
     "createdAt": "2026-12-31T11:26:46.808Z"
+  },
+  {
+    "briefId": "d738e6b5c3cf3e08",
+    "postId": "post-1798803707126-0",
+    "slug": "president-murmu-gives-assent-to-3-gst-amendment-bills-changes",
+    "status": "READY",
+    "score": 77,
+    "createdAt": "2027-01-01T11:41:47.126Z"
+  },
+  {
+    "briefId": "04e71ab553a3e24d",
+    "postId": "post-1798803707133-1",
+    "slug": "rbi-raises-wma-limit-for-states-and-uts-to-67-839-crore-from-61-008",
+    "status": "DRAFT",
+    "score": 64,
+    "createdAt": "2027-01-01T11:41:47.133Z"
   }
 ]
