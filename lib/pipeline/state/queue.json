@@ -238,5 +238,21 @@
     "status": "DRAFT",
     "score": 64,
     "createdAt": "2027-01-01T11:41:47.133Z"
+  },
+  {
+    "briefId": "b6cfdc081fd18a0e",
+    "postId": "post-1798886613693-0",
+    "slug": "epfo-new-notification-what-employers-and-salaried-employees-need",
+    "status": "DRAFT",
+    "score": 64,
+    "createdAt": "2027-01-02T10:43:33.693Z"
+  },
+  {
+    "briefId": "e345b80a91a02a0c",
+    "postId": "post-1798886613701-1",
+    "slug": "after-india-eu-fta-signing-focus-shifts-to-investment-pact-and-rules",
+    "status": "DRAFT",
+    "score": 61,
+    "createdAt": "2027-01-02T10:43:33.701Z"
   }
 ]

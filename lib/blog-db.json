@@ -4,6 +4,242 @@
   },
   "articles": [
     {
+      "id": "post-1798886613701-1",
+      "slug": "after-india-eu-fta-signing-focus-shifts-to-investment-pact-and-rules",
+      "title": "After India-EU FTA signing, focus shifts to investment pact and rules",
+      "excerpt": "Attention is shifting to a separate investment protection pact and the domestic rules foreign investors face in India, including in the tobacco sector.",
+      "category": "BUSINESS",
+      "pillar": "BUSINESS",
+      "primaryKeyword": "after indiaeu signing focus shifts",
+      "secondaryKeywords": [],
+      "searchIntent": "news-reaction",
+      "location": "India",
+      "url": "/insights/after-india-eu-fta-signing-focus-shifts-to-investment-pact-and-rules",
+      "sources": [
+        "https://economictimes.indiatimes.com/news/economy/foreign-trade/after-india-eu-fta-signing-focus-shifts-to-investment-pact-and-rules-for-investors/articleshow/137242024.cms"
+      ],
+      "author": "Unovia Advisory Research",
+      "reviewer": "",
+      "status": "DRAFT",
+      "publicationDate": "",
+      "updatedDate": "2027-01-02T10:43:33.701Z",
+      "date": "2027-01-02T10:43:33.701Z",
+      "readTime": "4 min read",
+      "content": "## Key Takeaways\n- After India-EU FTA signing, focus shifts to investment pact and rules for investors (Economic Times Economy).\n- Bottom line: what an Indian founder or SME should do about it.\n- Check the three points below against your own records.\n- Unovia advisors can confirm how it applies to you.\n\nIn short: Attention is shifting to a separate investment protection pact and the domestic rules foreign investors face in India, including in the tobacco sector. This is a business update, and the practical question is what an Indian founder or SME should do about it. The sections below cover what changed, who it affects, and what to check in your own records.\n\n## What happened?\nAttention is shifting to a separate investment protection pact and the domestic rules foreign investors face in India, including in the tobacco sector.\n\n## Why does it matter for you?\nThis is a business item. The practical question is what an Indian founder or SME should do about it.\n\n## What should you check?\n- How it affects your contracts or compliance calendar\n- Any cash-flow or funding implication\n- Whether your filings, registrations or disclosures change\n- If you are unsure, get a second opinion before acting.\n\n## What Unovia can do\nOur advisors in Kolkata review these updates against your actual filings, invoices and portfolio, and tell you whether anything changes for you.\n\n## Sources\n- [Economic Times Economy](https://economictimes.indiatimes.com/news/economy/foreign-trade/after-india-eu-fta-signing-focus-shifts-to-investment-pact-and-rules-for-investors/articleshow/137242024.cms)\n\nThis article is general information from Unovia, not professional advice for your specific situation. For a decision on your own numbers, talk to a Unovia advisor.\n\nNeed a second opinion on this? Unovia's advisors handle tax, GST, wealth and business questions every day. Book a call at https://unovia.in/contact.",
+      "fingerprint": "e345b80a91a02a0c",
+      "briefId": "e345b80a91a02a0c",
+      "promptVersion": "template-v1",
+      "model": "none",
+      "qa": {
+        "verdict": "fail",
+        "checks": [
+          {
+            "name": "seo-lint",
+            "status": "pass",
+            "detail": "title, headings, FAQ, sources and links present"
+          },
+          {
+            "name": "readability",
+            "status": "pass",
+            "detail": "avg sentence 15 words"
+          },
+          {
+            "name": "length",
+            "status": "warn",
+            "detail": "287 words (target 700–1400); template draft, needs LLM expansion"
+          },
+          {
+            "name": "originality",
+            "status": "fail",
+            "detail": "max overlap 81% with \"Swedish trade official sees fresh India opportunities under EU trade\""
+          },
+          {
+            "name": "legal",
+            "status": "pass",
+            "detail": "disclaimer, CTA and section requirements met"
+          },
+          {
+            "name": "geo-aeo",
+            "status": "warn",
+            "detail": "2 FAQ answers under 15 words; opening answer shorter than 25 words"
+          },
+          {
+            "name": "fact",
+            "status": "warn",
+            "detail": "LLM not configured; facts need human check"
+          }
+        ],
+        "checkedAt": "2027-01-02T10:43:33.701Z"
+      },
+      "faq": [
+        {
+          "q": "What happened?",
+          "a": "Attention is shifting to a separate investment protection pact and the domestic rules foreign investors face in India, including in the tobacco sector."
+        },
+        {
+          "q": "Who is affected?",
+          "a": "Anyone dealing with business matters: what an Indian founder or SME should do about it."
+        },
+        {
+          "q": "What should I do next?",
+          "a": "Check the official notification, then confirm with an advisor before changing filings or investments."
+        },
+        {
+          "q": "Where can I read the original?",
+          "a": "https://economictimes.indiatimes.com/news/economy/foreign-trade/after-india-eu-fta-signing-focus-shifts-to-investment-pact-and-rules-for-investors/articleshow/137242024.cms"
+        }
+      ],
+      "internalLinks": [
+        {
+          "title": "The Complete GST Annual Return Filing Checklist",
+          "slug": "gst-annual-return-filing-checklist"
+        },
+        {
+          "title": "Creating a Financial Plan That Works Through Market Cycles",
+          "slug": "financial-plan-through-market-cycles"
+        },
+        {
+          "title": "Wealth Preservation Strategies in Volatile Markets",
+          "slug": "wealth-preservation-volatile-markets"
+        },
+        {
+          "title": "Scaling Your Business: A Strategic Framework for 2024",
+          "slug": "scaling-business-strategic-framework"
+        },
+        {
+          "title": "NRI Taxation in India: Income, Property & Investments",
+          "slug": "nri-taxation-guide-india"
+        }
+      ],
+      "provenance": [
+        {
+          "source": "Economic Times Economy",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/after-india-eu-fta-signing-focus-shifts-to-investment-pact-and-rules-for-investors/articleshow/137242024.cms",
+          "fetchedAt": "2027-01-02T10:43:33.701Z"
+        }
+      ],
+      "writer": "template",
+      "batchId": "2027-01-02"
+    },
+    {
+      "id": "post-1798886613693-0",
+      "slug": "epfo-new-notification-what-employers-and-salaried-employees-need",
+      "title": "EPFO new notification: What employers and salaried employees need",
+      "excerpt": "EPFO's latest notification retains the 0.50% PF administrative charge payable by employers. Check the minimum monthly payments of ₹500 and ₹75, the effective date and whether the new EPF rules affect employees' salaries or PF savings.",
+      "category": "WEALTH",
+      "pillar": "WEALTH",
+      "primaryKeyword": "epfo notification what employers salaried",
+      "secondaryKeywords": [],
+      "searchIntent": "news-reaction",
+      "location": "India",
+      "url": "/insights/epfo-new-notification-what-employers-and-salaried-employees-need",
+      "sources": [
+        "https://www.livemint.com/money/personal-finance/epfo-new-notification-what-employers-and-salaried-employees-need-to-know-about-pf-administrative-charges-11798862556152.html"
+      ],
+      "author": "Unovia Advisory Research",
+      "reviewer": "",
+      "status": "DRAFT",
+      "publicationDate": "",
+      "updatedDate": "2027-01-02T10:43:33.693Z",
+      "date": "2027-01-02T10:43:33.693Z",
+      "readTime": "4 min read",
+      "content": "## Key Takeaways\n- EPFO new notification: What employers and salaried employees need to know about PF administrative charges (Livemint).\n- Bottom line: what an investor or saver should do about it.\n- Check the three points below against your own records.\n- Unovia advisors can confirm how it applies to you.\n\nIn short: EPFO's latest notification retains the 0.50% PF administrative charge payable by employers. Check the minimum monthly payments of ₹500 and ₹75, the effective date and whether the new EPF rules affect employees' salaries or PF savings. This is a wealth update, and the practical question is what an investor or saver should do about it. The sections below cover what changed, who it affects, and what to check in your own records.\n\n## What happened?\nEPFO's latest notification retains the 0.50% PF administrative charge payable by employers. Check the minimum monthly payments of ₹500 and ₹75, the effective date and whether the new EPF rules affect employees' salaries or PF savings.\n\n## Why does it matter for you?\nThis is a wealth item. The practical question is what an investor or saver should do about it.\n\n## What should you check?\n- How it affects your allocation or SIPs\n- Any interest-rate or valuation effect on your holdings\n- Whether your goals or timelines change\n- If you are unsure, get a second opinion before acting.\n\n## What Unovia can do\nOur advisors in Kolkata review these updates against your actual filings, invoices and portfolio, and tell you whether anything changes for you.\n\n## Sources\n- [Livemint](https://www.livemint.com/money/personal-finance/epfo-new-notification-what-employers-and-salaried-employees-need-to-know-about-pf-administrative-charges-11798862556152.html)\n\nThis article is general information from Unovia, not professional advice for your specific situation. For a decision on your own numbers, talk to a Unovia advisor.\n\nNeed a second opinion on this? Unovia's advisors handle tax, GST, wealth and business questions every day. Book a call at https://unovia.in/contact.",
+      "fingerprint": "b6cfdc081fd18a0e",
+      "briefId": "b6cfdc081fd18a0e",
+      "promptVersion": "template-v1",
+      "model": "none",
+      "qa": {
+        "verdict": "fail",
+        "checks": [
+          {
+            "name": "seo-lint",
+            "status": "pass",
+            "detail": "title, headings, FAQ, sources and links present"
+          },
+          {
+            "name": "readability",
+            "status": "pass",
+            "detail": "avg sentence 15 words"
+          },
+          {
+            "name": "length",
+            "status": "warn",
+            "detail": "309 words (target 700–1400); template draft, needs LLM expansion"
+          },
+          {
+            "name": "originality",
+            "status": "fail",
+            "detail": "max overlap 83% with \"Big relief for employers and trusts: EPFO extends provident fund\""
+          },
+          {
+            "name": "legal",
+            "status": "pass",
+            "detail": "disclaimer, CTA and section requirements met"
+          },
+          {
+            "name": "geo-aeo",
+            "status": "warn",
+            "detail": "3 FAQ answers under 15 words"
+          },
+          {
+            "name": "fact",
+            "status": "warn",
+            "detail": "LLM not configured; facts need human check"
+          }
+        ],
+        "checkedAt": "2027-01-02T10:43:33.693Z"
+      },
+      "faq": [
+        {
+          "q": "What happened?",
+          "a": "EPFO's latest notification retains the 0.50% PF administrative charge payable by employers. Check the minimum monthly payments of ₹500 and ₹75, the effective date and whether the new EPF rules affect employees' salaries or PF savings."
+        },
+        {
+          "q": "Who is affected?",
+          "a": "Anyone dealing with wealth matters: what an investor or saver should do about it."
+        },
+        {
+          "q": "What should I do next?",
+          "a": "Check the official notification, then confirm with an advisor before changing filings or investments."
+        },
+        {
+          "q": "Where can I read the original?",
+          "a": "https://www.livemint.com/money/personal-finance/epfo-new-notification-what-employers-and-salaried-employees-need-to-know-about-pf-administrative-charges-11798862556152.html"
+        }
+      ],
+      "internalLinks": [
+        {
+          "title": "The Complete GST Annual Return Filing Checklist",
+          "slug": "gst-annual-return-filing-checklist"
+        },
+        {
+          "title": "Creating a Financial Plan That Works Through Market Cycles",
+          "slug": "financial-plan-through-market-cycles"
+        },
+        {
+          "title": "Wealth Preservation Strategies in Volatile Markets",
+          "slug": "wealth-preservation-volatile-markets"
+        },
+        {
+          "title": "Scaling Your Business: A Strategic Framework for 2024",
+          "slug": "scaling-business-strategic-framework"
+        },
+        {
+          "title": "NRI Taxation in India: Income, Property & Investments",
+          "slug": "nri-taxation-guide-india"
+        }
+      ],
+      "provenance": [
+        {
+          "source": "Livemint",
+          "url": "https://www.livemint.com/money/personal-finance/epfo-new-notification-what-employers-and-salaried-employees-need-to-know-about-pf-administrative-charges-11798862556152.html",
+          "fetchedAt": "2027-01-02T10:43:33.693Z"
+        }
+      ],
+      "writer": "template",
+      "batchId": "2027-01-02"
+    },
+    {
       "id": "post-1798803707133-1",
       "slug": "rbi-raises-wma-limit-for-states-and-uts-to-67-839-crore-from-61-008",
       "title": "RBI raises WMA limit for states and UTs to ₹67,839 crore from ₹61,008",
@@ -4101,6 +4337,24 @@
     }
   ],
   "researchLogs": [
+    {
+      "id": "log-post-1798886613701-1",
+      "date": "2027-01-02T10:43:33.701Z",
+      "source": "Economic Times Economy",
+      "title": "After India-EU FTA signing, focus shifts to investment pact and rules for investors",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/after-india-eu-fta-signing-focus-shifts-to-investment-pact-and-rules-for-investors/articleshow/137242024.cms",
+      "status": "FLAGGED",
+      "notes": "pipeline 2027-01-02-16f7fc: fail (length, originality, geo-aeo, fact)"
+    },
+    {
+      "id": "log-post-1798886613693-0",
+      "date": "2027-01-02T10:43:33.693Z",
+      "source": "Livemint",
+      "title": "EPFO new notification: What employers and salaried employees need to know about PF administrative charges",
+      "url": "https://www.livemint.com/money/personal-finance/epfo-new-notification-what-employers-and-salaried-employees-need-to-know-about-pf-administrative-charges-11798862556152.html",
+      "status": "FLAGGED",
+      "notes": "pipeline 2027-01-02-16f7fc: fail (length, originality, geo-aeo, fact)"
+    },
     {
       "id": "log-post-1798803707133-1",
       "date": "2027-01-01T11:41:47.133Z",
